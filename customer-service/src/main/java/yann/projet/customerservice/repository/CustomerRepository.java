@@ -1,4 +1,7 @@
 package yann.projet.customerservice.repository;
 
-public interface CustomerRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+import yann.projet.customerservice.entities.Customer;
+
+public interface CustomerRepository extends JpaRepository <Customer, Long>{
 }
